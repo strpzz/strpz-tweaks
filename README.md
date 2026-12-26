@@ -32,7 +32,7 @@ STRPZ TWEAKS puts useful Windows gaming settings, clean-up tools and an app inst
 
 | App Installer | Utilities | Themes and settings |
 | :---: | :---: | :---: |
-| <img src=".github/assets/installer.webp" alt="App Installer page"> | <img src=".github/assets/utilities.webp" alt="Utilities page"> | <img src=".github/assets/settings.webp" alt="Settings page with four themes"> |
+| <img src=".github/assets/installer.webp" alt="App Installer page"> | <img src=".github/assets/utilities.webp" alt="Utilities page"> | <img src=".github/assets/settings.webp" alt="Settings page with twelve themes"> |
 
 ## Why STRPZ TWEAKS?
 
@@ -78,7 +78,7 @@ Start with a preset (**Balanced**, **Competitive**, **Streaming**) or go back wi
 - **Startup manager** for the apps that open when you sign in
 - **Restore points**, offered before your first change
 - **Updates inside the app**, only installed when you say yes
-- **Four themes**, adjustable glow, English and German
+- **Twelve themes** that also color the logo and the loading screen, adjustable glow, English and German
 
 ## Install
 
