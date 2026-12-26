@@ -61,7 +61,7 @@ Start with a preset (**Balanced**, **Competitive**, **Streaming**) or go back wi
 
 ### 📦 App Installer
 
-28 popular apps for browsing, gaming, streaming, work and development. Pick several and install them in one go through [WinGet](https://learn.microsoft.com/windows/package-manager/), Microsoft's package manager. Every app also links to its official website.
+28 popular apps for browsing, gaming, streaming, work and development. Pick several and install them in one go through [WinGet](https://learn.microsoft.com/windows/package-manager/), Microsoft's package manager. Remove them again with the uninstall button. Every app also links to its official website.
 
 ### 🧰 Utilities
 
