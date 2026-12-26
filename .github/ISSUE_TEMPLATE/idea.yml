@@ -1,0 +1,11 @@
+name: Idea
+description: Suggest a tweak, an app or a feature
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes: { label: Your idea, description: "What should the app do, and how would it help you?" }
+    validations: { required: true }
+  - type: textarea
+    id: source
+    attributes: { label: For tweaks, description: "Which Windows setting is it, does it have a downside, and is there a source?" }
