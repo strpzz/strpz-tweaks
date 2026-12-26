@@ -70,6 +70,7 @@ Start with a preset (**Balanced**, **Competitive**, **Streaming**) or go back wi
 | Temporary files | Check system files | Speed test (opens speedtest.net) |
 | Shader cache | Reset network stack | Driver check through Windows Update |
 | Old Windows updates | Flush DNS cache | |
+| Remove Microsoft Edge | | |
 
 ### And also
 
@@ -143,7 +144,7 @@ Ideas for later versions, without dates or promises:
 
 ## Credits
 
-Built with [.NET and WPF](https://github.com/dotnet/wpf) by Microsoft and contributors. Typefaces: [Archivo](https://github.com/Omnibus-Type/Archivo) and [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono). Icons: [Lucide](https://lucide.dev), [Simple Icons](https://simpleicons.org) and [Devicon](https://devicon.dev). Installer made with [NSIS](https://nsis.sourceforge.io).
+Built with [.NET and WPF](https://github.com/dotnet/wpf) by Microsoft and contributors. Typefaces: [Archivo](https://github.com/Omnibus-Type/Archivo) and [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono). Icons: [Lucide](https://lucide.dev), [Simple Icons](https://simpleicons.org) and [Devicon](https://devicon.dev). Installer made with [NSIS](https://nsis.sourceforge.io). Edge removal script by ave9858 (CC0).
 
 <img src=".github/assets/divider.svg" alt="" width="100%">
 
