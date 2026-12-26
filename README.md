@@ -7,7 +7,7 @@
 **Tune Windows for gaming. See every change. Undo it with one click.**
 
 [![Latest release](https://img.shields.io/github/v/release/strpzz/strpz-tweaks?style=for-the-badge&label=release&color=9500FF&labelColor=140A1E)](https://github.com/strpzz/strpz-tweaks/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/strpzz/strpz-tweaks/STRPZ-TWEAKS-Setup.exe?style=for-the-badge&label=downloads&color=B400E6&labelColor=140A1E)](https://github.com/strpzz/strpz-tweaks/releases)
+[![Downloads](https://img.shields.io/github/downloads/strpzz/strpz-tweaks/STRPZ-TWEAKS-Setup.exe?displayAssetName=false&style=for-the-badge&label=downloads&color=B400E6&labelColor=140A1E)](https://github.com/strpzz/strpz-tweaks/releases)
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-D100D1?style=for-the-badge&labelColor=140A1E)
 ![English and German](https://img.shields.io/badge/language-EN%20%7C%20DE-E600C3?style=for-the-badge&labelColor=140A1E)
 [![Discord](https://img.shields.io/badge/Discord-join-F500C8?style=for-the-badge&logo=discord&logoColor=white&labelColor=140A1E)](https://discord.com/invite/strpz)
