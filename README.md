@@ -63,6 +63,12 @@ Start with a preset (**Balanced**, **Competitive**, **Streaming**) or go back wi
 
 29 popular apps for browsing, gaming, streaming, work and development. Pick several and install them in one go through [WinGet](https://learn.microsoft.com/windows/package-manager/), Microsoft's package manager. Remove them again with the uninstall button. Every app also links to its official website.
 
+### 🎮 Controller
+
+- **Polling rate test:** shows how often your controller reports, how steadily, and your last result to compare with.
+- **Stick test:** checks drift, suggests a dead zone and shows whether each stick reaches its full range.
+- **Overclocking for PS4 and PS5 controllers:** a video guide inside the app and a link to the software by [Battle Beaver Customs](https://battlebeavercustoms.com/pages/overclocking). It is not part of STRPZ TWEAKS, does not work with Xbox controllers, and its guide turns off Memory Integrity, a Windows security feature. Anti-cheat programs may object to the driver.
+
 ### 🧰 Utilities
 
 | Clean up | Repair | Measure |
@@ -107,7 +113,7 @@ Start with a preset (**Balanced**, **Competitive**, **Streaming**) or go back wi
 
 - **The source code is not public.** Instead, this page and the app tell you plainly what it does, and you can check the results yourself in the log and in Windows.
 - **No data is collected.** No account, no tracking, no ads. Your settings stay on your PC.
-- **When it goes online:** at the start it asks GitHub for the newest version (you can turn that off). The App Installer uses WinGet, the driver check uses Windows Update, and links open in your browser.
+- **When it goes online:** at the start it asks GitHub for the newest version (you can turn that off). The App Installer uses WinGet, the driver check uses Windows Update, the video guide loads from GitHub, and links open in your browser.
 - **It runs without administrator rights.** Windows asks for permission only when a change needs it.
 - **Updates are signed.** The app refuses any update without a valid STRPZ signature or with the wrong checksum. If installing fails, your old version stays.
 
